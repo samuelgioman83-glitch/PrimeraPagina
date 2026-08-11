@@ -1,0 +1,39 @@
+main{
+    width: 80%;
+    margin: 20px auto;
+    background-color: rgba(87, 87, 152, 0.595); 
+    padding: 20px;
+    border: 1px solid black; /*tamaño del border*/ /*solid lo que hace que se vea */
+    color:antiquewhite;
+
+}
+.caja{ /*. es un indicador, lo que une con el class*/
+    background-color:blue;
+    padding: 20px; /*espacio que se deja entre las cosas/margen que se deja*/
+    margin-top: 15px; /*margen que se deja en la parte de arriba*/
+    border-left: 5px solid rgb(97, 97, 167); /*borde unicamente en la parte de la izquierda*/
+}
+
+body{
+    background-image: url(../imagenes/fondo_empresa.jpg);
+     background-size: cover; /*hace que cubra toda la pantalla*/
+    background-repeat: no-repeat; /*no se repita la imagen*/
+    background-position: center; /*centra la imagen*/
+    background-attachment: fixed; /*la imagen se queda fija mientras se hace scroll*/
+    background-size: 100vw 100vh; /*la imagen se ajusta al tamaño de la pantalla*/
+    height: 100vh; /*la altura de la pantalla*/
+}
+
+h1{
+    text-align: justify;
+    color: rgb(228, 203, 203);
+}
+nav,ul,li{
+color:antiquewhite
+ }
+ p{
+    color:rgb(233, 158, 61);
+ }
+ nav a{
+    color:seashell
+ }

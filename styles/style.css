@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-image: url(../imagenes/dinosaurios.avif);
+    background-size: cover; /*hace que cubra toda la pantalla*/
+    background-repeat: no-repeat; /*no se repita la imagen*/
+    background-position: center; /*centra la imagen*/
+    background-attachment: fixed; /*la imagen se queda fija mientras se hace scroll*/
+    background-size: 100vw 100vh; /*la imagen se ajusta al tamaño de la pantalla*/
+    height: 100vh; /*la altura de la pantalla*/
+}
+
+header{ /*header- lo que se va a modificar*/
+    background-color: rgb(228, 138, 138); /*color de el fondo*/
+    color: blueviolet; /*color de la letra*/
+    text-align: center; /*centrar el texto*/
+    padding: 30px;
+}
+header h1{ /*header enfocado en lo que se modificara, "h1"*/
+    font-size: 40;
+    margin-bottom: 10px;
+}
+header p{
+    font-size: 30px;
+}
+nav{
+    background-color: rgb(176, 230, 176);
+}
+nav ul{
+    list-style: none; /*estilo de la lista*/
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    padding: 20px;
+}
+nav ul li a{
+    color: black;
+}
+nav ul li a{
+    color: rgb(182, 112, 112);
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover{ /*color mientras se selecciona*/
+    background-color: black;
+}
+
+.banner{
+    text-align: center;
+    padding: 30px;
+    background-color: aquamarine;
+}
+.banner button{
+    padding: 12px 25px;
+    margin-top: 20px;
+    border-radius: 10px; /*ponerle bordes*/
+    color: blue;
+    cursor: pointer; /*poner cursor cuando se selecciona*/
+}
